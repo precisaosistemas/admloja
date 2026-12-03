@@ -2,12 +2,12 @@
 
 [Update]
 Name = ADMLOJA
-ProductVersion = 1.47.39
-URL = https://github.com/precisaosistemas/admloja/releases/download/v1.47.39/admloja-1.47.39.exe
-Size = 147492145
-MD5 = 92d4d3f744940c77662a6b88aeb5eb80
+ProductVersion = 1.47.40
+URL = https://github.com/precisaosistemas/admloja/releases/download/v1.47.40/admloja-1.47.40.exe
+Size = 147472061
+MD5 = bd2515c7620b05bb7792e7f3c2870add
 CommandLine = /exenoui /qn
-ServerFileName = admloja-1.47.39.exe
+ServerFileName = admloja-1.47.40.exe
 Flags = SilentInstall|NoRedetect
 RegistryKey = HKUD\Software\Precisao Sistemas\ADMLoja\Version
-Version = 1.47.39
+Version = 1.47.40
